@@ -1,0 +1,64 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,headheight=15pt,headsep=14pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,fancyhdr,booktabs}
+\definecolor{ink}{RGB}{18,65,86}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,pdftitle={Minimum test sets for CLDR plural rules}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Plural rules and software testing}
+\fancyhead[R]{\small\color{ink}19 December 2026}
+\fancyfoot[C]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\begin{document}
+\begin{center}
+{\huge\bfseries\color{ink}Minimum test sets for CLDR plural rules\par}
+\medskip
+{\small Scott Leibrand \qquad Generated with OpenAI Codex \qquad Version 1.0.0}
+\end{center}
+English uses \emph{one} for the count \texttt{1} and \emph{other} for \texttt{1.0}. A test harness that converts both to the same machine number can hide a bug before the selector even runs. We keep inputs as strings and ask how few examples a developer can reuse across languages while testing specific properties.
+
+\section*{Three suites for two releases}
+Take each explicitly listed cardinal and ordinal rule table in Unicode CLDR 48.0.0 or 49.0.0. There are 332 and 334 locale and type entries respectively. For each release separately, a common list must distinguish every pair of different functions on the domain and elicit every reachable category of each function. We compare counts and positions even across the two types. The last row adds a third requirement.
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Domain and obligations & Minimum strings\\
+\midrule
+Nonnegative integers, distinction and category coverage & 12\\
+Ordinary decimals including integers, same obligations & 16\\
+Ordinary decimals, both obligations plus single omissions & 29\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each row admits one list attaining the minimum for both releases. For the first row take
+\(0,1,2,3,4,5,6,7,10,11,81,1000000\).
+Append \texttt{0.1}, \texttt{0.011}, \texttt{1.0} and \texttt{1.1} for the second. Retaining all sixteen forces fifteen extra inputs for omission coverage. Reselecting the whole list saves two tests per entry.
+
+\section*{Which mistakes are covered?}
+For each explicit category delete one alternative, even the last, or delete one condition from an alternative containing at least two conditions. Apply the first matching category in source order, falling back to \emph{other}. Count an edit only if it changes an answer somewhere. We count identical ordered tables once per release.
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+CLDR & Edits & Effective & Caught by 16 & Caught by 29\\
+\midrule
+48 & 358 & 328 & 274 & 328\\
+49 & 364 & 337 & 282 & 337\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are simulated edits. The guarantee excludes changes of constants, multiple errors, compact notation, ranges, locale fallback and the translated wording itself.
+\newpage
+\section*{Reducing infinitely many inputs}
+For integers all direct comparisons stabilize by 900 and every modulus divides \(10^6\). Above the threshold replace \(i\) by \(900+((i-900)\bmod 10^6)\). The interval from zero through 1,000,899 therefore suffices. For decimal inputs apply the same reduction to the integer part. With a nonzero fraction, the numeric value and its remainders modulo integers are nonintegral, so they fail every integer membership test on the full value in these releases.
+
+Keep zero fractions separate by visible length \(0,1,2,\geq3\). Keep nonzero fractions of length one or two unchanged. For longer nonzero fractions write the printed fractional digits as an integer \(f=t10^z\), where \(10\nmid t\). The modular tests on \(f,t\) have periods dividing 100. Replace \(z\) by \(\min(z,2)\) and \(t\) by its residue modulo 100. If \(z=0\), \(t>1\) and \(t\equiv1\pmod{100}\), use 101 to preserve the test \(f=1\). Pad on the left to at least three places. This preserves all tested predicates, including those on visible length, with at most four fractional digits. Keeping the predicate values matters because two strings with identical unedited answers can expose different omissions.
+
+\section*{Certificates of minimum size}
+For each pair of different functions, take the set of representatives on which they disagree. For each reachable category take its preimage in the corresponding function. For each effective edit add the set on which the edited answer differs from the unedited one. A suite must intersect every required set. A list meeting them all is an upper bound. A collection of \(m\) pairwise disjoint required sets forces at least \(m\) inputs. The supplied lists and disjoint collections match for each row on page one. The lower bounds can be checked without trusting the search solver.
+
+\section*{Using the results}
+For an existing suite that already expands all ordinary CLDR sample ranges at the printed precision, 35 effective edits counted by locale escape in either release. Adding \texttt{2.12}, \texttt{3.00}, \texttt{12.01} and \texttt{5.011} in 39 selected checks across 17 cardinal entries catches them all. This baseline assumes full expansion of the ranges.
+
+\small
+\href{https://github.com/scottleibrand/cldr-plural-probes}{Source, fixtures and certificates} include \texttt{certify.py}, \texttt{verify\_decimal.py}, \texttt{portfolio.py} and the separate scalar checker \texttt{direct.py}. See Unicode's \href{https://unicode.org/reports/tr35/tr35-numbers.html\#Language_Plural_Rules}{plural rule specification} and CLDR JSON data for \href{https://github.com/unicode-org/cldr-json/tree/48.0.0/cldr-json/cldr-core/supplemental}{48} and \href{https://github.com/unicode-org/cldr-json/tree/49.0.0/cldr-json/cldr-core/supplemental}{49}. Project code and text are MIT licensed. Unicode data and derived fixtures retain their Unicode license.
+\end{document}

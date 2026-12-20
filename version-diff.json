@@ -1,0 +1,130 @@
+{
+  "target": "49",
+  "runtime": "48.0",
+  "rows": 330,
+  "calls": 5280,
+  "inputs": 16,
+  "unsupported": [
+    "cardinal/tg",
+    "cardinal/und",
+    "ordinal/tg",
+    "ordinal/und"
+  ],
+  "mismatches": [
+    {
+      "name": "cardinal/vi",
+      "count": 5,
+      "examples": [
+        {
+          "input": "0",
+          "expected": "one",
+          "actual": "other"
+        },
+        {
+          "input": "1",
+          "expected": "one",
+          "actual": "other"
+        },
+        {
+          "input": "0.1",
+          "expected": "one",
+          "actual": "other"
+        },
+        {
+          "input": "0.011",
+          "expected": "one",
+          "actual": "other"
+        }
+      ]
+    },
+    {
+      "name": "cardinal/gl",
+      "count": 1,
+      "examples": [
+        {
+          "input": "1000000",
+          "expected": "many",
+          "actual": "other"
+        }
+      ]
+    },
+    {
+      "name": "ordinal/af",
+      "count": 8,
+      "examples": [
+        {
+          "input": "2",
+          "expected": "few",
+          "actual": "other"
+        },
+        {
+          "input": "3",
+          "expected": "few",
+          "actual": "other"
+        },
+        {
+          "input": "4",
+          "expected": "few",
+          "actual": "other"
+        },
+        {
+          "input": "5",
+          "expected": "few",
+          "actual": "other"
+        }
+      ]
+    },
+    {
+      "name": "ordinal/bg",
+      "count": 7,
+      "examples": [
+        {
+          "input": "1",
+          "expected": "one",
+          "actual": "other"
+        },
+        {
+          "input": "2",
+          "expected": "two",
+          "actual": "other"
+        },
+        {
+          "input": "3",
+          "expected": "few",
+          "actual": "other"
+        },
+        {
+          "input": "4",
+          "expected": "few",
+          "actual": "other"
+        }
+      ]
+    },
+    {
+      "name": "ordinal/es",
+      "count": 4,
+      "examples": [
+        {
+          "input": "1",
+          "expected": "one",
+          "actual": "other"
+        },
+        {
+          "input": "3",
+          "expected": "one",
+          "actual": "other"
+        },
+        {
+          "input": "81",
+          "expected": "one",
+          "actual": "other"
+        },
+        {
+          "input": "1.0",
+          "expected": "one",
+          "actual": "other"
+        }
+      ]
+    }
+  ]
+}

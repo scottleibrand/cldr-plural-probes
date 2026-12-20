@@ -1,0 +1,60 @@
+{
+  "makePlural": {
+    "compact": {
+      "target": "49",
+      "runtime": "custom",
+      "rows": 334,
+      "calls": 5344,
+      "inputs": 16,
+      "unsupported": [],
+      "mismatches": []
+    },
+    "robust": {
+      "target": "49",
+      "runtime": "custom",
+      "rows": 334,
+      "calls": 9686,
+      "inputs": 29,
+      "unsupported": [],
+      "mismatches": []
+    },
+    "representatives": {
+      "target": "49",
+      "runtime": "custom",
+      "rows": 334,
+      "calls": 185704,
+      "inputs": 556,
+      "unsupported": [],
+      "mismatches": []
+    }
+  },
+  "formatJS": {
+    "compact": {
+      "target": "49",
+      "runtime": "FormatJS",
+      "rows": 334,
+      "calls": 5344,
+      "inputs": 16,
+      "unsupported": [],
+      "mismatches": []
+    },
+    "robust": {
+      "target": "49",
+      "runtime": "FormatJS",
+      "rows": 334,
+      "calls": 9686,
+      "inputs": 29,
+      "unsupported": [],
+      "mismatches": []
+    },
+    "representatives": {
+      "target": "49",
+      "runtime": "FormatJS",
+      "rows": 334,
+      "calls": 185704,
+      "inputs": 556,
+      "unsupported": [],
+      "mismatches": []
+    }
+  }
+}

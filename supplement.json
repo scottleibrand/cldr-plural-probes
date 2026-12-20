@@ -1,0 +1,101 @@
+{
+ "counts": [
+  "2.12",
+  "3.00",
+  "12.01",
+  "5.011"
+ ],
+ "proof": [
+  [
+   "cardinal/sl",
+   4
+  ],
+  [
+   "cardinal/dsb",
+   9
+  ],
+  [
+   "cardinal/pl",
+   15
+  ],
+  [
+   "cardinal/pl",
+   12
+  ]
+ ],
+ "tests": {
+  "cardinal/bs": {
+   "5.011": "other",
+   "2.12": "other"
+  },
+  "cardinal/cs": {
+   "2.12": "many",
+   "3.00": "many"
+  },
+  "cardinal/dsb": {
+   "3.00": "other"
+  },
+  "cardinal/gv": {
+   "2.12": "many",
+   "12.01": "many"
+  },
+  "cardinal/hr": {
+   "5.011": "other",
+   "2.12": "other"
+  },
+  "cardinal/hsb": {
+   "3.00": "other"
+  },
+  "cardinal/is": {
+   "5.011": "other"
+  },
+  "cardinal/lv": {
+   "2.12": "zero",
+   "5.011": "one",
+   "3.00": "other",
+   "12.01": "one"
+  },
+  "cardinal/mk": {
+   "5.011": "other"
+  },
+  "cardinal/pl": {
+   "2.12": "other",
+   "3.00": "other",
+   "5.011": "other",
+   "12.01": "other"
+  },
+  "cardinal/prg": {
+   "2.12": "zero",
+   "5.011": "one",
+   "3.00": "other",
+   "12.01": "one"
+  },
+  "cardinal/ru": {
+   "2.12": "other",
+   "3.00": "other",
+   "5.011": "other",
+   "12.01": "other"
+  },
+  "cardinal/sh": {
+   "5.011": "other",
+   "2.12": "other"
+  },
+  "cardinal/sk": {
+   "2.12": "many",
+   "3.00": "many"
+  },
+  "cardinal/sl": {
+   "2.12": "few"
+  },
+  "cardinal/sr": {
+   "5.011": "other",
+   "2.12": "other"
+  },
+  "cardinal/uk": {
+   "2.12": "other",
+   "3.00": "other",
+   "5.011": "other",
+   "12.01": "other"
+  }
+ }
+}

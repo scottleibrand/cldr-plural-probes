@@ -1,0 +1,21 @@
+{
+  "node": "24.22.3",
+  "icu": "78.3",
+  "cldr": "48.0",
+  "checked": 330,
+  "calls": 42900,
+  "unsupported": [
+    "cardinal/und",
+    "ordinal/und"
+  ],
+  "resolved": {
+    "ordinal/mo": "ro",
+    "ordinal/tl": "fil",
+    "cardinal/jw": "jv",
+    "ordinal/sh": "sr",
+    "cardinal/sh": "sr",
+    "cardinal/tl": "fil",
+    "cardinal/mo": "ro"
+  },
+  "mismatches": []
+}

@@ -1,0 +1,266 @@
+{
+ "rows": 334,
+ "sample_calls": 14991,
+ "distinct_inputs": 330,
+ "robust_calls": 9686,
+ "edits": 767,
+ "effective_edits": 715,
+ "missed": 35,
+ "unique_effective": 337,
+ "unique_missed": 19,
+ "gaps": [
+  {
+   "name": "cardinal/bs",
+   "variant": 6,
+   "probes": [
+    "0.011"
+   ]
+  },
+  {
+   "name": "cardinal/bs",
+   "variant": 13,
+   "probes": [
+    "1000000.12"
+   ]
+  },
+  {
+   "name": "cardinal/cs",
+   "variant": 5,
+   "probes": [
+    "2.4",
+    "3.0"
+   ]
+  },
+  {
+   "name": "cardinal/dsb",
+   "variant": 9,
+   "probes": [
+    "3.0"
+   ]
+  },
+  {
+   "name": "cardinal/gv",
+   "variant": 4,
+   "probes": [
+    "2.4",
+    "12.0"
+   ]
+  },
+  {
+   "name": "cardinal/hr",
+   "variant": 6,
+   "probes": [
+    "0.011"
+   ]
+  },
+  {
+   "name": "cardinal/hr",
+   "variant": 13,
+   "probes": [
+    "1000000.12"
+   ]
+  },
+  {
+   "name": "cardinal/hsb",
+   "variant": 9,
+   "probes": [
+    "3.0"
+   ]
+  },
+  {
+   "name": "cardinal/is",
+   "variant": 6,
+   "probes": [
+    "0.011"
+   ]
+  },
+  {
+   "name": "cardinal/lv",
+   "variant": 2,
+   "probes": [
+    "1000000.12"
+   ]
+  },
+  {
+   "name": "cardinal/lv",
+   "variant": 3,
+   "probes": [
+    "0.011"
+   ]
+  },
+  {
+   "name": "cardinal/lv",
+   "variant": 4,
+   "probes": [
+    "0.01",
+    "1.02"
+   ]
+  },
+  {
+   "name": "cardinal/lv",
+   "variant": 8,
+   "probes": [
+    "0.01"
+   ]
+  },
+  {
+   "name": "cardinal/lv",
+   "variant": 10,
+   "probes": [
+    "1.02"
+   ]
+  },
+  {
+   "name": "cardinal/mk",
+   "variant": 6,
+   "probes": [
+    "0.011"
+   ]
+  },
+  {
+   "name": "cardinal/pl",
+   "variant": 4,
+   "probes": [
+    "2.4",
+    "3.0"
+   ]
+  },
+  {
+   "name": "cardinal/pl",
+   "variant": 12,
+   "probes": [
+    "7.1"
+   ]
+  },
+  {
+   "name": "cardinal/pl",
+   "variant": 15,
+   "probes": [
+    "12.0"
+   ]
+  },
+  {
+   "name": "cardinal/prg",
+   "variant": 2,
+   "probes": [
+    "1000000.12"
+   ]
+  },
+  {
+   "name": "cardinal/prg",
+   "variant": 3,
+   "probes": [
+    "0.011"
+   ]
+  },
+  {
+   "name": "cardinal/prg",
+   "variant": 4,
+   "probes": [
+    "0.01",
+    "1.02"
+   ]
+  },
+  {
+   "name": "cardinal/prg",
+   "variant": 8,
+   "probes": [
+    "0.01"
+   ]
+  },
+  {
+   "name": "cardinal/prg",
+   "variant": 10,
+   "probes": [
+    "1.02"
+   ]
+  },
+  {
+   "name": "cardinal/ru",
+   "variant": 5,
+   "probes": [
+    "2.4",
+    "3.0"
+   ]
+  },
+  {
+   "name": "cardinal/ru",
+   "variant": 12,
+   "probes": [
+    "7.1"
+   ]
+  },
+  {
+   "name": "cardinal/ru",
+   "variant": 15,
+   "probes": [
+    "12.0"
+   ]
+  },
+  {
+   "name": "cardinal/sh",
+   "variant": 6,
+   "probes": [
+    "0.011"
+   ]
+  },
+  {
+   "name": "cardinal/sh",
+   "variant": 13,
+   "probes": [
+    "1000000.12"
+   ]
+  },
+  {
+   "name": "cardinal/sk",
+   "variant": 5,
+   "probes": [
+    "2.4",
+    "3.0"
+   ]
+  },
+  {
+   "name": "cardinal/sl",
+   "variant": 4,
+   "probes": [
+    "2.4"
+   ]
+  },
+  {
+   "name": "cardinal/sr",
+   "variant": 6,
+   "probes": [
+    "0.011"
+   ]
+  },
+  {
+   "name": "cardinal/sr",
+   "variant": 13,
+   "probes": [
+    "1000000.12"
+   ]
+  },
+  {
+   "name": "cardinal/uk",
+   "variant": 5,
+   "probes": [
+    "2.4",
+    "3.0"
+   ]
+  },
+  {
+   "name": "cardinal/uk",
+   "variant": 12,
+   "probes": [
+    "7.1"
+   ]
+  },
+  {
+   "name": "cardinal/uk",
+   "variant": 15,
+   "probes": [
+    "12.0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@formatjs/intl-pluralrules": "^8.0.0",
+    "make-plural": "^8.2.0"
+  }
+}

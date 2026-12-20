@@ -1,0 +1,23 @@
+{
+  "babel": "2.19.0",
+  "cldr": "49",
+  "calls": 178476,
+  "rows": 321,
+  "unsupported": [
+    "cardinal/nah",
+    "ordinal/mo",
+    "ordinal/tl",
+    "cardinal/guw",
+    "cardinal/ars",
+    "cardinal/jw",
+    "cardinal/und",
+    "ordinal/sh",
+    "ordinal/und",
+    "cardinal/sh",
+    "cardinal/tl",
+    "cardinal/smi",
+    "cardinal/mo"
+  ],
+  "resolved": {},
+  "mismatches": []
+}

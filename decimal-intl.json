@@ -1,0 +1,12 @@
+{
+  "target": "48",
+  "runtime": "48.0",
+  "rows": 330,
+  "calls": 165660,
+  "inputs": 502,
+  "unsupported": [
+    "cardinal/und",
+    "ordinal/und"
+  ],
+  "mismatches": []
+}
